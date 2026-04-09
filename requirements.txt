@@ -1,0 +1,26 @@
+# Core
+numpy>=1.24.0
+Pillow>=10.0.0
+scipy>=1.11.0
+
+# Deep learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Hashing library (optional — paper uses custom implementations above)
+imagehash>=4.3.1
+imagededup>=0.3.2
+
+# Evaluation / ML utilities
+scikit-learn>=1.3.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Notebooks
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Progress bars
+tqdm>=4.65.0
